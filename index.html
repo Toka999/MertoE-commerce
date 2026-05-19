@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+    <body>
+        <header class="d-flex align-items-center mt-3 pb-4 px-5 pt-1 border-bottom">
+            <a href="https://demo.theme-sky.com/merto/" class="ms-5 ps-2"><img src="./Media/logo.png" alt="Merto" width="133" height="42"></a>
+            <div class=" position-relative ms-5  ps-5 d-flex me-4 align-items-center  text-dark link-danger text-opacity">
+                    <div ><i class="bi bi-telephone fs-3 me-2 ms-5 ps-1 "></i></div>
+                    <div class="d-flex flex-column">
+                        <span class="fw-semibold">Contact us 24/7</span>
+                        <!--improve-->
+                        <a  href ="tel:+9239427879"class="streched-link text-dark  fw-bold text-decoration-none"><small>(+92) 3942 7879</small></a>    
+                    </div>
+                </div> 
+            <div class="bg-secondary-subtle   rounded-2 position-relative  ms-5 me-4" style="z-index: 999; width:40%; padding:0.8%;">
+                <form action="" class="d-flex flex-row align-items-center">
+                    <select name="" id="" class=" bg-transparent border-0 pe-5">
+                        <option value="" class="">All Categories</option>
+                        <option value="">Car care</option>
+                        <option value="">Beauty</option>
+                        <option value="">Fashion</option>
+                        <option value="">Health</option>
+                    </select>
+                    <div class="vr mx-2"></div>
+                    <input type="text" id="input-alert" style="outline: none;" placeholder="Search for products" class="flex-grow-1 focus-none border-0 bg-transparent ps-2">
+                    <!--improve-->
+                    <div class="bg-dark position-absolute end-0 me-1  rounded-1 " data-bs-toggle="tooltip"  data-bs-title="Search" data-bs-placement="top"data-bs-custom-class="custom-tooltip" style="padding-top: 1%;padding-bottom: 1%;"><a href="#" ><i class="m-3  fa-solid fa-magnifying-glass text-light fa-sm "></i></a></div>
+                </form>
+            </div>
+            <div id="suggestionBox" class="position-absolute  p-4 pt-5 bg-white shadow-lg rounded-bottom d-none " style="z-index: 100; top:4%; left: 30.5%; width:40% ">
+                    <h6 class="fw-bold mt-5">Popular search</h6>
+                    <div class="d-flex flex-wrap gap-2 ">
+                        <span class="badge border text-dark fw-normal p-2">smartphone</span>
+                        <span class="badge border text-dark fw-normal p-2">tablet</span>
+                        <span class="badge border text-dark fw-normal p-2">playstation</span>
+                        <span class="badge border text-dark fw-normal p-2">Controller</span>
+                        <span class="badge border text-dark fw-normal p-2">Laptop</span>
+                        <span class="badge border text-dark fw-normal p-2">Womens fashion</span>
+                        <span class="badge border text-dark fw-normal p-2">furniture</span>
+                        <span class="badge border text-dark fw-normal p-2">Home & decor</span>
+                        <span class="badge border text-dark fw-normal p-2">Camera</span>
+                        <span class="badge border text-dark fw-normal p-2">smartphone</span>
+                        <span class="badge border text-dark fw-normal p-2">tablet</span>
+                        <span class="badge border text-dark fw-normal p-2">playstation</span>
+                        <span class="badge border text-dark fw-normal p-2">Controller</span>
+                        <span class="badge border text-dark fw-normal p-2">Laptop</span>
+                        <span class="badge border text-dark fw-normal p-2">Womens fashion</span>
+                        <span class="badge border text-dark fw-normal p-2">furniture</span>
+                        <span class="badge border text-dark fw-normal p-2">Home & decor</span>
+                        <span class="badge border text-dark fw-normal p-2">Camera</span>
+                    </div>
+            </div>
+            <div class="dropdown hover-dropdown ms-4">
+                <button class="btn d-flex align-items-center border-0 text-dark ms-5 link-danger" type="button" data-bs-toggle="dropdown">
+                    <img src="./Media/download.png" class="me-2 " width="20"> English
+                    <i class="bi bi-chevron-down ms-1" style="font-size: 0.7rem;"></i> 
+                </button>
+                <ul class="dropdown-menu border-0 shadow ms-4 ps-3 pt-3">
+                    <li><a class="dropdown-item" href="#"><img src="./Media/France.png" alt="" width="20"   class="me-2">Francais</a></li>
+                    <li><a class="dropdown-item" href="#"> <img src="./Media/spanol.png" alt="" width="20"  class="me-2">Español</a></li>
+                    <li><a class="dropdown-item" href="#"><img src="./Media/Port.png" alt="" width="20" class="me-2">Portugues</a></li>
+                </ul>
+            </div>
+
+            <div class="dropdown hover-dropdown1">
+                <button class="btn d-flex align-items-center border-0 text-dark link-danger" type="button" data-bs-toggle="dropdown">
+                    USD
+                    <i class="bi bi-chevron-down ms-1" style="font-size: 0.7rem;"></i> 
+                </button>
+                <ul class="dropdown-menu x border-0 shadow  ps-3 pt-3">
+                    <li><a class="dropdown-item " href="#">EUR</a></li>
+                    <li><a class="dropdown-item" href="#">BRL</a></li>
+                </ul>
+            </div>
+            <div class="account me-2">
+                <a href="" class="text-decoration-none text-dark link-danger ms-2"><i class="fa-regular fa-user fa-lg"></i> <b>Account</b></a>
+            </div>
+            <i class="bi bi-heart fs-5 ms-3 position-relative link-danger text-dark"><span class="position-absolute  start-50 bottom-50  badge rounded-circle bg-danger px-2 h-50 w-50 d-flex align-items-center justify-content-center mb-1 ms-1" ><small>0</small></span></i>
+            <i class="bi bi-cart4 fs-5 ms-3 position-relative link-danger text-dark"><span class="position-absolute  start-50 bottom-50  badge rounded-circle bg-danger px-2 h-50 w-50 d-flex align-items-center justify-content-center mb-1 ms-1" ><small>0</small></span></i>
+        </header>
+
+
+        <div class="border-bottom d-flex flex-row align-items-center position-relative">
+            <div class=" ms-5 ps-5 py-3 border-end " style="width: 14%;">
+                <b><a href="#shop-categories" data-bs-toggle="offcanvas" class="text-decoration-none text-dark link-danger"> <i class="fa-solid fa-bars me-2"></i> <small>SHOP BY CATEGORIES</small> </a></b>
+            </div>
+            <div class="dropdown text-dark link-danger ms-3"> 
+                <button type="button" data-bs-toggle="dropdown" class="btn dropdown fw-semibold">  
+                    Homepages
+                    <i class="bi bi-chevron-down ms-1" style="font-size: 0.7rem;"></i>
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a href="#" class="dropdown-item">cccccccccccc</a></li>
+                    <li><a href="#" class="dropdown-item">cccccccccccc</a></li>
+                    <li><a href="#" class="dropdown-item">cccccccccccc</a></li>
+                </ul>
+            </div>
+            <div class="dropdown text-dark link-danger">
+                <button type="button " aria-expanded="false" data-bs-toggle="dropdown" class="btn  dropdown fw-semibold">
+                    Categories
+                <i class="bi bi-chevron-down ms-1" style="font-size: 0.7rem;"></i>
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a href="#" class="dropdown-item">xxxxxxx</a></li>
+                    <li><a href="#" class="dropdown-item">xxxxxxx</a></li>
+                    <li><a href="#" class="dropdown-item">xxxxxxx</a></li>
+                </ul>
+            </div>
+            <div class="dropdown text-dark link-danger ">
+                <button class="btn dropdown fw-semibold" data-bs-toggle="dropdown" type="button">
+                    Products
+                    <i class="bi bi-chevron-down ms-1" style="font-size: 0.7rem;"></i>
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a href="#" class="dropdown-item">eeee</a></li>
+                    <li><a href="#" class="dropdown-item">eeee</a></li>
+                    <li><a href="#" class="dropdown-item">eeee</a></li>
+                    <li><a href="#" class="dropdown-item">eeee</a></li>
+                </ul>
+            </div>
+            <div class="dropdown text-dark link-danger">
+                <button class="btn dropdown fw-semibold" type="button" data-bs-toggle="dropdown">
+                    Pages
+                    <i class="bi bi-chevron-down ms-1" style="font-size: 0.7rem;"></i>
+                </button>
+                <ul class="dropdown-menu">
+                <li><a href="#" class="dropdown-item">llllll</a></li>
+                <li><a href="#" class="dropdown-item">llllll</a></li>
+                <li><a href="#" class="dropdown-item">llllll</a></li>
+                <li><a href="#" class="dropdown-item">llllll</a></li>
+                </ul>
+            </div>
+            <a href="#" class="text-decoration-none link-danger text-dark fw-semibold ms-4">About us</a>
+            <a href="#" class="text-decoration-none link-danger text-dark fw-semibold ms-4">Blog</a>
+            <div class="link-danger text-dark ms-4"><i class="fa-solid fa-tag "></i><a href="#" class="text-decoration-none link-danger text-dark fw-semibold streched-link">Best Discount</a></div>
+            <div class="dropdown text-dark link-danger position-absolute end-0 me-5 pe-5">
+                <button type="button" data-bs-toggle="dropdown" class="btn dropdown fw-semibold">
+                    Recently viewed
+                    <i class="bi bi-chevron-down ms-1" style="font-size: 0.7rem;"></i>
+                </button>
+            </div>
+        </div>
+        
+
+        <div class="offcanvas offcanvas-start" style="width: 17.4%;" tabindex="-1" id="shop-categories">
+            <div class="offcanvas-header bg-dark p-3">
+                <i class="fa-solid fa-bars text-light"></i>
+                <h6 class="offcanvas-title text-light ms-3">SHOP BY CATEGORIES</h6>
+            </div>
+            <div class="offcanvas-body bg-light d-flex flex-column p-0">
+                <a href="#" class="text-dark text-decoration-none fs-6"><div class="border-bottom p-3 position-relative"><i class="fa-solid fa-shirt me-2"></i>Fashion <i class="fa-solid fa-chevron-right fa-xs position-absolute end-0 top-50 me-4 text-dark text-opacity-25"></i></div></a>
+                <a href="#" class="text-dark text-decoration-none fs-6"><div class="border-bottom p-3 position-relative"><i class="fa-solid fa-tablet-screen-button me-2"></i> Phone &Tablet <i class="fa-solid fa-chevron-right fa-xs position-absolute end-0 top-50 me-4 text-dark text-opacity-25"></i></div></a>
+                <a href="#" class="text-dark text-decoration-none fs-6"><div class="border-bottom p-3 position-relative"><i class="fa-solid fa-tv me-2"></i> Laptop & Computer<i class="fa-solid fa-chevron-right fa-xs position-absolute end-0 top-50 me-4 text-dark text-opacity-25"></i></div></a>
+                <a href="#" class="text-dark text-decoration-none fs-6"><div class="border-bottom p-3 position-relative"><i class="fa-regular fa-camera me-2"></i> Camera & Photo<i class="fa-solid fa-chevron-right fa-xs position-absolute end-0 top-50 me-4 text-dark text-opacity-25"></i></div></a>
+                <a href="#" class="text-dark text-decoration-none fs-6"><div class="border-bottom p-3 position-relative"><i class="fa-solid fa-couch me-2"></i> Home & Decor <i class="fa-solid fa-chevron-right fa-xs position-absolute end-0 top-50 me-4 text-dark text-opacity-25"></i></div></a>
+                <a href="#" class="text-dark text-decoration-none fs-6"><div class="border-bottom p-3 position-relative"><i class="fa-solid fa-person-dress me-2"></i>Beauty & Health <i class="fa-solid fa-chevron-right fa-xs position-absolute end-0 top-50 me-4 text-dark text-opacity-25"></i></div></a>
+                <a href="#" class="text-dark text-decoration-none fs-6"><div class="border-bottom p-3 position-relative"><i class="fa-solid fa-gamepad me-2"></i>Game Accessories <i class="fa-solid fa-chevron-right fa-xs position-absolute end-0 top-50 me-4 text-dark text-opacity-25"></i></div></a>
+                <a href="#" class="text-dark text-decoration-none fs-6"><div class="border-bottom p-3 position-relative"><i class="fa-solid fa-car me-2"></i>Autopart <i class="fa-solid fa-chevron-right fa-xs position-absolute end-0 top-50 me-4 text-dark text-opacity-25"></i></div></a>
+            </div>
+        </div>
+
+        <section class="pt-3" style="margin-left: 16%;">
+            <nav aria-label="breadcrumb" style="--bs-breadcrumb-divider: '>';" class="">
+                <ol class="breadcrumb ">
+                    <li class="breadcrumb-item "><a href="#" class="text-dark link-dark link-underline link-underline-opacity-0 fw-semibold link-underline-opacity-100-hover">Home</a></li>
+                    <li class="breadcrumb-item "><a href="#" class="text-dark link-dark link-underline link-underline-opacity-0 fw-semibold link-underline-opacity-100-hover">Shop</a></li>
+                    <li class="breadcrumb-item "><a href="#" class="text-dark link-dark link-underline link-underline-opacity-0 fw-semibold link-underline-opacity-100-hover">Electronic</a></li>
+                    <li class="breadcrumb-item "><a href="#" class="text-dark link-dark link-underline link-underline-opacity-0 fw-semibold link-underline-opacity-100-hover">Apple</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Apple Watch Series 9 GPS 45mm, Aluminum Case with Sport Band</li>
+                </ol>
+            </nav>
+
+            <div class="d-flex flex-row">
+                <div class=" d-flex flex-column">
+                    <img src="./Media/brown.jpg" alt="Brown" class="border mb-2  rounded-1 img-thumbnail  " onclick="updateMainImage(this)"width=100 >
+                    <img src="./Media/Black.jpg" alt="Black" class="border mb-2  rounded-1 img-thumbnail" onclick="updateMainImage(this)"width=100>
+                    <img src="./Media/Grey.jpg" alt="Grey" class="border mb-2  rounded-1 img-thumbnail" onclick="updateMainImage(this)"width=100>
+                    <img src="./Media/metal.jpg" alt="Metal" class="border mb-2  rounded-1 img-thumbnail" onclick="updateMainImage(this)"width=100>
+                </div>
+                <div class="col-5 border ms-2">
+                    <div class="zoom-container h-100" id="container">
+                        <img src="./Media/brown.jpg" alt="Brown" id="big-picture" class=" w-100 h-100 position-relative">
+                    </div>
+                    
+                    <div class="d-flex flex-row position-absolute justify-content-between align-items-center ms-5" style="width:31%; top:25%">
+                         <div class="bg-danger p-1 rounded-2" style="width: 9%; "><span class="text-light fw-bold ps-2 ">-6%</span></div>
+                         <div class="bg-transparent p-2 shadow-sm rounded-2 border d-flex justify-content-center align-items-center link-danger"><a href=""><i class="fa-solid fa-expand text-dark "></i></a></div>
+                    </div>
+                    
+                </div>
+                <div class="col-4 d-flex flex-column ms-5">
+                    <div><a href="#" class="text-decoration-none text-secondary link-danger">Apple</a></div>
+                    <div>
+                        <h3><b>Apple Watch Series 9 GPS 45mm,</b></h3>
+                        <h3><b>Aluminum Case with Sport Band</b></h3>
+                        <div class="d-flex flex-row  align-items-center">
+                            <i class="fa-solid fa-star fa-sm"></i>
+                            <i class="fa-solid fa-star fa-sm"></i>
+                            <i class="fa-solid fa-star fa-sm"></i>
+                            <i class="fa-solid fa-star fa-sm"></i>
+                            <i class="fa-solid fa-star-half-stroke fa-sm"></i>
+                            <small class="text-secondary ms-2">4.50 (2 Reviews)</small> 
+                            <a href="" class="text-secondary ms-2 link-danger  link-underline-secondary ">Write a review</a>
+                        </div>
+                        <div class="d-flex flex-column justify-content-center mt-3">
+                           <div class="d-flex flex-row align-items-center"> <i class="me-1 fa-solid fa-check fa-xs text-success"></i> <small>WatchOS</small></div> 
+                           <div class="d-flex flex-row align-items-center"> <i class="me-1 fa-solid fa-check fa-xs text-success"></i> <small>Memory 32 GB</small></div> 
+                           <div class="d-flex flex-row align-items-center"> <i class="me-1 fa-solid fa-check fa-xs text-success"></i> <small>Battery Lithium</small></div> 
+                        </div>
+                        <div class="d-flex flex-row mt-4 align-items-start">
+                            <div>
+                                <h3>$890</h3>
+                                <div class="bg-secondary-subtle px-2 rounded-1 "><p class="text-success"><b>In stock</b></p></div>
+                            </div>
+                            <del class="text-secondary mt-1"><h5 class="text-secondary">$950</h5></del>                            
+
+                        </div>
+                        <div class="mt-2">
+                            <b >Color:</b>
+                            <div class="d-flex flex-row mt-2">
+                                <img src="./Media/Black.jpg" class="img-thumbnail me-1" onclick="updateMainImage(this)" style="width: 11%;" alt="...">
+                                <img src="./Media/brown.jpg" class="img-thumbnail me-1" onclick="updateMainImage(this)" style="width: 11%;" alt="...">
+                                <img src="./Media/Grey.jpg" class="img-thumbnail me-1" onclick="updateMainImage(this)" style="width: 11%;" alt="...">
+                                <img src="./Media/metal.jpg" class="img-thumbnail me-1" onclick="updateMainImage(this)" style="width: 11%;" alt="...">
+                            </div>
+                        </div>
+                        <div class="d-flex flex-row align-items-center mt-4" >
+                                <div class="  d-flex flex-row bg-secondary-subtle rounded-2 justify-content-between py-2" style="width: 20%; height:100%">
+                                    <button id="minus"class="border-0 bg-transparent"><i class="fa-solid fa-2xs fa-minus"></i></button>
+                                    <div id="value">1</div>
+                                    <button id="plus" class=" border-0 bg-transparent"><i class="fa-solid fa-2xs fa-plus"></i></button>
+                                </div>           
+                            <button id="cart" class="btn border-0 bg-dark text-light p-2 ms-1 px-5  " style="height: 100%;"><b><i class="fa-solid fa-2xs fa-plus"></i> ADD TO CART</b></button>
+                            <button  id="buy"class="btn border-0 bg-danger text-light p-2 ms-1 px-5 " style="height: 100%;"><b>BUY NOW</b> </button>      
+                        </div>
+                        <div class="d-flex flex-row align-items-center mt-3">
+                            <div><i class="fa-regular fa-heart fa-xs text-secondary me-1"></i> <small class="text-secondary">Add to wishlist</small></div>
+                            <div><i class="fa-solid fa-arrow-right-arrow-left fa-2xs text-secondary me-1 ms-5"></i> <small class="text-secondary">Add to compare</small></div>
+                        </div>
+                        <div class="d-flex flex-column mt-4" >
+                            <h6><b>Special offer</b></h6>
+                            <div class="border border-dark ps-4 py-3 d-flex flex-column rounded-1">
+                                <div class="mb-2"><img src="./Media/wallet icon.jpg" class="me-2" alt=""><small>10% off, maximum $20 when paying with PAYPAL</small></div>
+                                <div><img src="./Media/offericon.jpg" class="me-2" alt=""><small>50% off or More iPad Cases, Covers & Keyboard Folios</small></div>
+                            </div>
+
+                        </div>
+                        <div class="mt-4 d-flex flex-column">
+                            <div><small class="text-secondary me-2">SKU:</small><small class="text-dark">WHY91OSQCW</small></div>
+                            <div><small class="text-secondary me-2">Categories: </small><a href="" class="text-decoration-none text-dark link-danger">Apple</a>,<a href="" class="text-decoration-none text-dark link-danger">Smartwatch</a></div>
+                            <div class="mt-2">
+                                <a href="" class="text-decoration-none text-dark link-danger"><i class="fa-brands fa-facebook-f me-2"></i> </a>
+                                <a href="" class="text-decoration-none text-dark link-danger"><i class="fa-brands fa-pinterest-p me-2"></i> </a>
+                               <a href="" class="text-decoration-none text-dark link-danger"><i class="fa-brands fa-x-twitter me-2"></i> </a> 
+                                <a href="" class="text-decoration-none text-dark link-danger"><i class="fa-brands fa-linkedin-in border border-dark me-2"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <h3 class="mt-5 pt-5"><b>Related Products</b></h3>
+            <div class="swiper mySwiper  mt-4" style="margin-right:24%;">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide border">
+                        <div class="card" style="width: 18rem;">
+                            <img src="./Media/smartwatch.jpg" alt="Apple Watch" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="fw-bold">$990</h5>
+                                <p>Apple Watch Series 7</p>
+                            </div>
+                        </div>  
+                    </div>
+                    <div class="swiper-slide border">
+                        <div class="card" style="width: 18rem;">
+                             <img src="./Media/earpods.jpg" alt="Mouse" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="fw-bold">$70</h5>
+                                <p>Smart Earpods</p>
+                            </div>
+                        </div>  
+                    </div>
+                    <div class="swiper-slide border">
+                        <div class="card" style="width: 18rem;">
+                             <img src="./Media/headphones.jpg" alt="Mouse" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="fw-bold">$80</h5>
+                                <p>Headphones</p>
+                            </div>
+                        </div>  
+                    </div>
+                    <div class="swiper-slide border">
+                        <div class="card" style="width: 18rem;">
+                            <img src="./Media/laptop.jpg" alt="Apple Watch" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="fw-bold">$990</h5>
+                                <p>Gaming Laptop</p>
+                            </div>
+                        </div>  
+                    </div>
+                     <div class="swiper-slide border">
+                        <div class="card" style="width: 18rem;">
+                             <img src="./Media/orange smartwatch.jpg" alt="Mouse" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="fw-bold">$40</h5>
+                                <p>Apple Orange Smartwatch</p>
+                            </div>
+                        </div>  
+                    </div>
+                     <div class="swiper-slide border">
+                        <div class="card" style="width: 18rem;">
+                             <img src="./Media/iphone.jpg" alt="Mouse" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="fw-bold">$140</h5>
+                                <p>i Phone15</p>
+                            </div>
+                        </div>  
+                    </div>
+                     <div class="swiper-slide border">
+                        <div class="card" style="width: 18rem;">
+                             <img src="./Media/ps.jpg" alt="Mouse" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="fw-bold">$200</h5>
+                                <p>PlayStation</p>
+                            </div>
+                        </div>  
+                    </div>
+                </div>
+                <div class="swiper-button-next text-dark"></div>
+                <div class="swiper-button-prev text-dark"></div>
+            </div>
+            
+        </section>
+        <footer class="bg-dark d-flex flex-column align-items-center  mt-5">
+            <div class="pt-5 d-flex flex-row" >
+                <div class="col-2 mt-5 ">
+                    <img src="./Media/logo (1).png" alt="" style="width: 75%; margin-bottom: 12%;">
+                    <div class="text-secondary"> 
+                        <p class="m-0"><i class="fa-solid fa-location-dot"></i> 29 SE 2nd Ave,Miami</p>
+                        <p class="ms-4">Florida 33131, United States</p>
+                    </div>
+                    <div class="text-secondary">
+                        <p><i class="fa-regular fa-envelope "></i> info@example.com</p>
+                    </div>
+                    <div>
+                        <h5 class="text-light link-danger"><b>(+92) 3942 7879</b></h6>
+                    </div>
+                </div>
+                <div class="col-1  mt-5 text-light" style="margin-left: 5%;">
+                    <b><p>SHOPPING</p></b>
+                    <div class="d-flex flex-column">
+                        <a href="" class="text-decoration-none text-light link-danger  mb-3">Wishlist</a>
+                        <a href="" class="text-decoration-none text-light link-danger mb-3">Shop by Brand</a>
+                        <a href="" class="text-decoration-none text-light link-danger mb-3">offers</a>
+                        <a href="" class="text-decoration-none text-light link-danger mb-3">Track order</a>
+                        <a href="" class="text-decoration-none text-light link-danger mb-3">Size Guide</a>
+                    </div>
+                </div>
+                <div class="col-1 mt-5 text-light  me-5 " style="width:13%; margin-left: 8%;">
+                    <b><p>IMFORMATION</p></b>
+                    <div class="d-flex flex-column">
+                        <a href="" class="text-decoration-none text-light link-danger  mb-3">Track Order</a>
+                        <a href="" class="text-decoration-none text-light link-danger mb-3"> Shipping & Returns</a>
+                        <a href="" class="text-decoration-none text-light link-danger mb-3">about us</a>
+                        <a href="" class="text-decoration-none text-light link-danger mb-3">Help</a>
+                        <a href="" class="text-decoration-none text-light link-danger mb-3">Gift Cards</a>
+                    </div>
+                </div>
+                <div class="col-1  mt-5 text-light " style="margin-left: 3%; width:11%;">
+                    <b><p>ACCOUNT</p></b>
+                    <div class="d-flex flex-column">
+                        <a href="" class="text-decoration-none text-light link-danger mb-3">Cart</a>
+                        <a href="" class="text-decoration-none text-light link-danger mb-3">My account</a>
+                        <a href="" class="text-decoration-none text-light link-danger mb-3">My orders</a>
+                        <a href="" class="text-decoration-none text-light link-danger mb-3">Wishlist</a>
+                        <a href="" class="text-decoration-none text-light link-danger  mb-3">Affiliate Program</a>
+                    </div>
+                </div>
+                <div class="col-4 text-light  mt-5 ps-5" style="margin-left: 5%;">
+                    <h4 class="mb-5"><b>Let's keep in touch</b></h4>
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control w-75 p-2 ps-4 border border-end-0 border border-secondary inp bg-transparent" placeholder="enter your email address"  aria-describedby="button-addon2" >
+                        <button class="btn btn-outline-secondary border border-secondary border-start-0" type="button" id="button-addon2"><i class="fa-solid fa-arrow-right text-light link-danger"></i></button>
+                    </div>  
+                    <div>
+                        <a href="#" class="text-decoration-none text-light link-danger"><i class="fa-brands fa-facebook-f  me-3"></i></a>
+                        <a href="#" class="text-decoration-none text-light link-danger"><i class="fa-brands fa-tiktok me-3"></i></a>
+                        <a href="#" class="text-decoration-none text-light link-danger"><i class="fa-brands fa-x-twitter me-3"></i></a>
+                        <a href="#" class="text-decoration-none text-light link-danger"><i class="fa-brands fa-youtube me-3"></i></a>
+                        <a href="#" class="text-decoration-none text-light link-danger"><i class="fa-brands fa-instagram me-3"></i></a>
+                    </div>
+                </div>
+            </div>
+            <section class="border border-secondary  d-flex flex-row text-light justify-content-between py-4 mt-4" style="width: 65%; padding-left: 5%; padding-right: 5%;">
+                <div class="d-flex flex-row align-items-cstart">
+                    <div class="p-2"><i class="fa-solid fa-phone fa-2xl"></i></div>
+                    <div>
+                        <b class=""> <p>Didn't find what you were looking for ?</p></b>
+                        <a href="" class="text-light"> Contact Us</a>
+                    </div>
+                </div>
+                <div class="d-flex flex-row align-items-cstart">
+                    <div class="p-2"><i class="fa-regular fa-face-smile-beam fa-2xl"></i></div>
+                    <div>
+                        <b class=""> <p>How can we help you today?</p></b>
+                        <a href="" class="text-light"> Help Center</a>
+                    </div>
+                </div>
+                <div class="d-flex flex-row align-items-cstart">
+                    <div class="p-2"><i class="fa-brands fa-centercode fa-2xl "></i></div>
+                    <div>
+                        <b class=""> <p>We'd love to hear what you think!</p></b>
+                        <a href="" class="text-light"> Give Feedback</a>
+                    </div>
+                </div>
+
+            </section>
+            <div class=" d-flex flex-row justify-content-between row-gap-5 py-5 " style="width:65%">
+                <p class="text-secondary"> Copright @ Merto All Rights Reserved</p>
+                <img src="./Media/payment-icons-1.png" alt="" class="w-25">
+            </div>
+        </footer>
+
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="./main.js"></script>
+    </body>
+</html>

@@ -1,0 +1,94 @@
+.hover-dropdown:hover> .dropdown-menu{
+    display: block;
+    margin-top: 21%;
+}
+
+.dropdown-menu{
+    transition: all 0.3s ease;
+}
+.hover-dropdown1:hover> .x{
+    display: block;
+    margin-top: 49%;
+}
+.max :hover{
+    background-color: rgba(255, 20, 71, 0.904);
+    
+}
+
+.inp::placeholder
+{
+    color:rgb(139, 137, 137);
+}
+
+/* تنسيق زر ADD TO CART عند الهوفر */
+#cart {
+    transition: all 0.3s ease; /* عشان اللون يتغير بنعومة */
+}
+
+#cart:hover {
+    background-color: #f8f9fa !important; /* لون الخلفية يتغير لأبيض دخاني */
+    color: #212529 !important; /* لون الخط يتغير لأسود */
+    border: 1px solid #212529 !important; /* إضافة إطار أسود */
+}
+
+
+#cart, #buy {
+    opacity: 0.5;
+    filter: grayscale(80%); 
+    cursor: pointer; 
+    transition: all 0.4s ease; 
+}
+#cart:hover, #buy:hover {
+    opacity: 1; 
+    filter: grayscale(0%); 
+    
+}
+
+
+#cart:hover {
+    background-color: #fdfdfd !important;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#buy:hover {
+    background-color: #ffffff !important;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2) !important;
+    color:rgb(184, 44, 44) !important;
+    border: 1px solid rgb(184, 44, 44) !important;
+}
+.swiper-button-next, .swiper-button-prev {
+    background-color: black;
+    width: 40px;
+    height: 40px;
+    color: white !important;
+}
+.swiper-button-next:after, .swiper-button-prev:after {
+    font-size: 18px; /* Make the arrow smaller */
+}
+
+.zoom-container {
+    position: relative;
+    width: 100%; /* هيتظبط حسب الكولوم في بوتستراب */
+    overflow: hidden; /* أهم سطر: عشان الصورة لما تكبر متغطيش على الكلام اللي برا */
+    cursor: zoom-in;
+}
+
+#big-picture {
+    width: 100%;
+    transition: transform 0.1s ease-out; /* عشان الحركة تكون ناعمة */
+    transform-origin: center; /* مكان التكبير */
+    display: block;
+}
+
+#lens {
+  position: absolute;
+  border: 2px solid #fff;
+  border-radius: 50%; /* عشان تبقى دايرة */
+  width: 150px;
+  height: 150px;
+  background-repeat: no-repeat;
+  cursor: none;
+  display: none; 
+  pointer-events: none; 
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
